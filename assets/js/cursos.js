@@ -2,7 +2,7 @@
 window.CURSOS = {
   "asistente-contable": {
     "titulo": "Asistente Contable",
-    "areaNombre": "Contabilidad y talento humano",
+    "areaNombre": "Contabilidad",
     "descripcion": "Tu futuro en números: aprende contabilidad, tributación, nómina y finanzas con casos reales y docentes expertos, para desempeñarte como asistente contable desde el primer día.",
     "modalidad": "Flexible",
     "certificacion": "Certificación incluida",
@@ -27,7 +27,7 @@ window.CURSOS = {
   },
   "tributacion": {
     "titulo": "Tributación Contable y Manejo del SRI",
-    "areaNombre": "Contabilidad y talento humano",
+    "areaNombre": "Contabilidad",
     "descripcion": "Actualízate, cumple y crece: aprende a manejar el portal del SRI y a cumplir las obligaciones tributarias de personas y empresas, incluida la facturación electrónica.",
     "certificacion": "Certificación institucional",
     "temasTitulo": "Temario del curso",
@@ -50,7 +50,7 @@ window.CURSOS = {
   },
   "talento-humano": {
     "titulo": "Talento Humano: Gestión Laboral",
-    "areaNombre": "Contabilidad y talento humano",
+    "areaNombre": "Contabilidad",
     "descripcion": "Impulsa tu futuro en el área laboral: aprende desde cero a gestionar los procesos de talento humano de una empresa, con casos reales, plantillas y asesoría durante todo el curso.",
     "certificacion": "Certificación institucional",
     "temasTitulo": "Temario del curso",
@@ -171,7 +171,7 @@ window.CURSOS = {
     "areaNombre": "Oficios técnicos",
     "descripcion": "Repara hoy, crea tu futuro: aprende a diagnosticar y reparar equipos electrónicos en un curso 100% práctico, con herramientas y equipos incluidos.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio Torrenova)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
     "certificacion": "Certificado de finalización",
     "temasTitulo": "Aprenderás a reparar",
     "temas": [
@@ -239,7 +239,7 @@ window.CURSOS = {
     "areaNombre": "Oficios técnicos",
     "descripcion": "Aprende desde cero y desarrolla una habilidad con alta demanda: diagnostica y repara los electrodomésticos más comunes del hogar con clases prácticas y casos reales.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio Torrenova)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
     "temasTitulo": "Aprenderás",
     "temas": [
       "Cocinas: instalación, diagnóstico y reparación",
@@ -261,7 +261,7 @@ window.CURSOS = {
     "areaNombre": "Oficios técnicos",
     "descripcion": "Aprende desde cero y conviértete en un mecánico profesional: diagnostica, repara y da mantenimiento a motocicletas en un curso 100% práctico.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio Torrenova)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
     "duracion": "4 semanas",
     "certificacion": "Certificado de finalización",
     "temasTitulo": "Aprenderás",
@@ -283,7 +283,7 @@ window.CURSOS = {
     "titulo": "Ebanistería y Carpintería con Melamina",
     "areaNombre": "Oficios técnicos",
     "descripcion": "Convierte tu pasión en un oficio real: diseña y fabrica tus propios muebles en melamina, practicando con herramientas profesionales y logrando acabados con calidad de taller.",
-    "sedes": "Guayaquil y Quito (Edificio Torrenova)",
+    "sedes": "Guayaquil y Quito (Carolina)",
     "temasTitulo": "Aprenderás",
     "temas": [
       "Corte y armado con melamina",
