@@ -50,7 +50,7 @@ window.CURSOS = {
   },
   "talento-humano": {
     "titulo": "Talento Humano: Gestión Laboral",
-    "areaNombre": "Contabilidad",
+    "areaNombre": "Talento Humano",
     "descripcion": "Impulsa tu futuro en el área laboral: aprende desde cero a gestionar los procesos de talento humano de una empresa, con casos reales, plantillas y asesoría durante todo el curso.",
     "certificacion": "Certificación institucional",
     "temasTitulo": "Temario del curso",
