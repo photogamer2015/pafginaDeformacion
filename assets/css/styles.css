@@ -453,6 +453,7 @@ html.is-loading { overflow: hidden; }
 .team-grid--docentes { --cols: 4; --gap: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
 .team-grid--docentes > .team-card { width: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); }
 .team-card--docente { display: flex; flex-direction: column; }
+.team-card--docente:hover, .team-card--docente:hover .team-card__frame img { transform: none; }
 .team-card--docente h3 { text-wrap: balance; }
 .team-card--docente p { flex: 1; display: block; padding: 12px 10px; border-radius: 12px; color: var(--navy-800); font-size: 14px; line-height: 1.45; text-wrap: balance; }
 .team-card--docente p span { display: block; margin-bottom: 2px; color: var(--orange-700); font-size: 12px; }
