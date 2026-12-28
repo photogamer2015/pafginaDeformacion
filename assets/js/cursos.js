@@ -21,7 +21,7 @@ window.CURSOS = {
       "Asesoría durante todo el curso",
       "Cupos limitados"
     ],
-    "afiche": "assets/img/curso-tributacion.webp?v=20261228"
+    "afiche": "assets/img/curso-tributacion.webp?v=202612284"
   },
   "talento-humano": {
     "titulo": "Talento Humano y Gestión de Nómina",
@@ -46,7 +46,7 @@ window.CURSOS = {
       "Asesoría durante todo el curso",
       "Aprende desde cero"
     ],
-    "afiche": "assets/img/curso-talento-humano.webp?v=20261228"
+    "afiche": "assets/img/curso-talento-humano.webp?v=202612284"
   },
   "asistente-contable": {
     "titulo": "Asistente Contable, Tributario y Laboral",
@@ -71,7 +71,7 @@ window.CURSOS = {
       "Clases prácticas y actualizadas"
     ],
     "bono": "Curso de Excel Administrativo gratis.",
-    "afiche": "assets/img/curso-asistente-contable.webp?v=20261228"
+    "afiche": "assets/img/curso-asistente-contable.webp?v=202612284"
   },
   "marketing-digital": {
     "titulo": "Marketing Digital con Inteligencia Artificial",
@@ -122,7 +122,6 @@ window.CURSOS = {
       "Clases prácticas y en vivo",
       "Material de apoyo"
     ],
-    "bono": "Obsequio: curso pregrabado de Ciberseguridad.",
     "whatsapp": "593962716288",
     "afiche": "assets/img/curso-python.webp?v=20261228"
   },
@@ -194,7 +193,7 @@ window.CURSOS = {
       "Herramientas y equipos incluidos"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-servicio-tecnico.webp?v=20261228"
+    "afiche": "assets/img/curso-servicio-tecnico.webp?v=202612284"
   },
   "aires-acondicionados": {
     "titulo": "Aires Acondicionados e Introducción a Neveras",
@@ -217,7 +216,7 @@ window.CURSOS = {
       "Soporte y asesoría"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-aires-acondicionados.webp?v=20261228"
+    "afiche": "assets/img/curso-aires-acondicionados.webp?v=202612284"
   },
   "ebanisteria": {
     "titulo": "Ebanistería y Carpintería con Melamina",
@@ -236,7 +235,7 @@ window.CURSOS = {
       "Aprende haciendo desde el primer día"
     ],
     "bono": "Camiseta oficial del curso gratis.",
-    "afiche": "assets/img/curso-ebanisteria.webp?v=20261228"
+    "afiche": "assets/img/curso-ebanisteria.webp?v=202612284"
   },
   "diseno-modas": {
     "titulo": "Diseño de Modas: Corte y Confección",
@@ -254,7 +253,7 @@ window.CURSOS = {
       "Cupos limitados"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-diseno-modas.webp?v=20261228"
+    "afiche": "assets/img/curso-diseno-modas.webp?v=202612284"
   },
   "mecanica-motos": {
     "titulo": "Mecánica de Motos",
@@ -277,7 +276,7 @@ window.CURSOS = {
       "Aprende desde cero"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-mecanica-motos.webp?v=20261228"
+    "afiche": "assets/img/curso-mecanica-motos.webp?v=202612284"
   },
   "electricidad": {
     "titulo": "Electricidad Residencial y Domótica",
@@ -299,7 +298,7 @@ window.CURSOS = {
       "Docentes especializados"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-electricidad.webp?v=20261228"
+    "afiche": "assets/img/curso-electricidad.webp?v=202612284"
   },
   "electrodomesticos": {
     "titulo": "Reparación de Electrodomésticos",
@@ -321,6 +320,6 @@ window.CURSOS = {
       "Apoyo personalizado"
     ],
     "whatsapp": "593962716288",
-    "afiche": "assets/img/curso-electrodomesticos.webp?v=20261228"
+    "afiche": "assets/img/curso-electrodomesticos.webp?v=202612284"
   }
 };
