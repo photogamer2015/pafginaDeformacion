@@ -24,7 +24,7 @@ window.CURSOS = {
     "afiche": "assets/img/curso-tributacion.webp?v=20261228"
   },
   "talento-humano": {
-    "titulo": "Talento Humano: Gestión Laboral",
+    "titulo": "Talento Humano y Gestión de Nómina",
     "areaNombre": "Empresariales",
     "descripcion": "Impulsa tu futuro en el área laboral: aprende desde cero a gestionar los procesos de talento humano de una empresa, con casos reales, plantillas y asesoría durante todo el curso.",
     "certificacion": "Certificación institucional",
@@ -49,7 +49,7 @@ window.CURSOS = {
     "afiche": "assets/img/curso-talento-humano.webp?v=20261228"
   },
   "asistente-contable": {
-    "titulo": "Asistente Contable",
+    "titulo": "Asistente Contable, Tributario y Laboral",
     "areaNombre": "Empresariales",
     "descripcion": "Tu futuro en números: aprende contabilidad, tributación, nómina y finanzas con casos reales y docentes expertos, para desempeñarte como asistente contable desde el primer día.",
     "modalidad": "Flexible",
@@ -152,7 +152,7 @@ window.CURSOS = {
     "afiche": "assets/img/curso-excel.webp?v=20261228"
   },
   "impresion-3d": {
-    "titulo": "Impresión 3D",
+    "titulo": "Impresión 3D y Diseño de Piezas",
     "areaNombre": "Tecnológicos",
     "descripcion": "Curso profesional para convertir tus ideas en objetos reales: aprende a modelar piezas, configurar la impresora y resolver las fallas más comunes de impresión.",
     "modalidad": "Presencial o virtual",
@@ -178,7 +178,7 @@ window.CURSOS = {
     "areaNombre": "Tecnológicos",
     "descripcion": "Repara hoy, crea tu futuro: aprende a diagnosticar y reparar equipos electrónicos en un curso 100% práctico, con herramientas y equipos incluidos.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
     "certificacion": "Certificado de finalización",
     "temasTitulo": "Aprenderás a reparar",
     "temas": [
@@ -223,7 +223,7 @@ window.CURSOS = {
     "titulo": "Ebanistería y Carpintería con Melamina",
     "areaNombre": "Tecnológicos",
     "descripcion": "Convierte tu pasión en un oficio real: diseña y fabrica tus propios muebles en melamina, practicando con herramientas profesionales y logrando acabados con calidad de taller.",
-    "sedes": "Guayaquil y Quito (Carolina)",
+    "sedes": "Guayaquil y Quito (Edificio TorreNova Piso 5 Of.5B)",
     "temasTitulo": "Aprenderás",
     "temas": [
       "Corte y armado con melamina",
@@ -261,7 +261,7 @@ window.CURSOS = {
     "areaNombre": "Tecnológicos",
     "descripcion": "Aprende desde cero y conviértete en un mecánico profesional: diagnostica, repara y da mantenimiento a motocicletas en un curso 100% práctico.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
     "duracion": "4 semanas",
     "certificacion": "Certificado de finalización",
     "temasTitulo": "Aprenderás",
@@ -306,7 +306,7 @@ window.CURSOS = {
     "areaNombre": "Tecnológicos",
     "descripcion": "Aprende desde cero y desarrolla una habilidad con alta demanda: diagnostica y repara los electrodomésticos más comunes del hogar con clases prácticas y casos reales.",
     "modalidad": "Presencial",
-    "sedes": "Guayaquil (Sauces 8) y Quito (Carolina)",
+    "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
     "temasTitulo": "Aprenderás",
     "temas": [
       "Cocinas: instalación, diagnóstico y reparación",
