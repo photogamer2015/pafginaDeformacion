@@ -103,20 +103,24 @@ window.CURSOS = {
     "titulo": "Programación con Python + Automatización con IA",
     "areaNombre": "Empresariales",
     "descripcion": "Aprende a programar con Python y a automatizar procesos con inteligencia artificial, desarrollando proyectos prácticos que podrás aplicar en tu negocio o empleo.",
-    "modalidad": "Presencial o virtual",
-    "sedes": "Guayaquil · Virtual para todo el Ecuador",
+    "modalidad": "Virtual (clases en vivo)",
+    "sedes": "Todo el Ecuador",
     "duracion": "4 semanas",
     "certificacion": "Certificado al finalizar",
-    "temasTitulo": "Aprenderás a crear",
+    "temasTitulo": "Temario del curso",
     "temas": [
-      "Bots de WhatsApp que responden 24/7",
-      "Agentes inteligentes que crean, piensan y actúan",
-      "Automatizaciones que conectan apps y datos",
-      "Proyectos reales para tu negocio o empleo"
+      "Fundamentos de Python",
+      "Programación de aplicaciones",
+      "Manejo de datos",
+      "Análisis y visualización de datos",
+      "Automatización de tareas",
+      "Inteligencia artificial aplicada",
+      "Bots de WhatsApp",
+      "Proyecto integrador"
     ],
     "beneficios": [
-      "Clases prácticas",
-      "Proyectos reales"
+      "Clases prácticas y en vivo",
+      "Material de apoyo"
     ],
     "bono": "Obsequio: curso pregrabado de Ciberseguridad.",
     "whatsapp": "593962716288",
@@ -151,17 +155,20 @@ window.CURSOS = {
     "titulo": "Impresión 3D",
     "areaNombre": "Tecnológicos",
     "descripcion": "Curso profesional para convertir tus ideas en objetos reales: aprende a modelar piezas, configurar la impresora y resolver las fallas más comunes de impresión.",
-    "modalidad": "Presencial",
-    "sedes": "Guayaquil y Quito",
-    "temasTitulo": "Aprenderás",
+    "modalidad": "Presencial o virtual",
+    "sedes": "Guayaquil y Quito · Virtual para todo el Ecuador",
+    "duracion": "4 semanas",
+    "certificacion": "Certificación al finalizar",
+    "temasTitulo": "Temario del curso",
     "temas": [
-      "Modelado de piezas 3D",
-      "Configuración de la impresora",
-      "Diagnóstico y solución de fallas"
+      "Modelado 3D: diseña tus ideas",
+      "Configuración de impresoras",
+      "Diagnóstico y fallas",
+      "Proyectos prácticos"
     ],
     "beneficios": [
-      "Curso profesional",
-      "Matrícula abierta"
+      "Equipos reales",
+      "Docentes especializados"
     ],
     "whatsapp": "593962716288",
     "afiche": "assets/img/curso-impresion-3d.webp?v=20261228"
