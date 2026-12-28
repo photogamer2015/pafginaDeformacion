@@ -280,6 +280,7 @@
     var chips = $$('[data-filter]', wrap);
     var search = $('[data-course-search]', wrap);
     var cards = $$('.course-card', scope);
+    var groups = $$('[data-group]', scope);
     var countEl = $('[data-course-count]', scope);
     var empty = $('[data-course-empty]', scope);
     var area = 'todos';
@@ -294,6 +295,9 @@
         var show = okArea && okText;
         c.hidden = !show;
         if (show) shown++;
+      });
+      groups.forEach(function (g) {
+        g.hidden = !cards.some(function (c) { return !c.hidden && c.dataset.area === g.dataset.group; });
       });
       if (countEl) countEl.textContent = shown === 1 ? '1 curso disponible' : shown + ' cursos disponibles';
       if (empty) empty.hidden = shown !== 0;
