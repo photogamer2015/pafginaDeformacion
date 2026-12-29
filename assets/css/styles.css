@@ -198,7 +198,7 @@ html.is-loading { overflow: hidden; }
 .dropdown > a:hover { background: var(--bg-soft); color: var(--orange-600); }
 
 .nav__item--mega { position: static; }
-.dropdown--mega { top: 100%; left: 50%; width: min(980px, calc(100vw - 48px)); padding: 0; transform: translate(-50%, 6px); display: grid; grid-template-columns: 1fr 2fr 240px; overflow: hidden; }
+.dropdown--mega { top: 100%; left: 50%; width: min(980px, calc(100vw - 48px)); padding: 0; transform: translate(-50%, 6px); display: grid; grid-template-columns: 2fr 1fr 240px; overflow: hidden; }
 .nav__item.is-open > .dropdown--mega { transform: translate(-50%, 0); }
 .mega__col { padding: 26px 22px; }
 .mega__col + .mega__col { border-left: 1px solid var(--line); }
@@ -728,7 +728,7 @@ a.contact-card:hover { border-color: var(--line-strong); box-shadow: var(--shado
   .header__inner { gap: 16px; }
   .nav__link, .nav__toggle { padding: 10px 10px; font-size: 14.5px; }
   .brand__text strong { font-size: 19px; }
-  .dropdown--mega { grid-template-columns: 1fr 2fr; }
+  .dropdown--mega { grid-template-columns: 2fr 1fr; }
   .mega__promo { display: none; }
   .card-grid--5 { grid-template-columns: repeat(3, 1fr); }
 }

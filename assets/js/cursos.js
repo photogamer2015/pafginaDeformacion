@@ -127,7 +127,7 @@ window.CURSOS = {
   },
   "excel": {
     "titulo": "Excel Básico, Intermedio, Avanzado y Macros",
-    "areaNombre": "Empresariales",
+    "areaNombre": "Tecnológicos",
     "descripcion": "Convierte tus datos en información y toma mejores decisiones: domina Excel desde lo básico hasta la automatización con macros, con ejercicios y proyectos paso a paso.",
     "modalidad": "100% virtual (en vivo y grabadas)",
     "sedes": "Todo el Ecuador",
@@ -152,7 +152,7 @@ window.CURSOS = {
   },
   "impresion-3d": {
     "titulo": "Impresión 3D y Diseño de Piezas",
-    "areaNombre": "Técnicos",
+    "areaNombre": "Tecnológicos",
     "descripcion": "Curso profesional para convertir tus ideas en objetos reales: aprende a modelar piezas, configurar la impresora y resolver las fallas más comunes de impresión.",
     "modalidad": "Presencial o virtual",
     "sedes": "Guayaquil y Quito · Virtual para todo el Ecuador",
