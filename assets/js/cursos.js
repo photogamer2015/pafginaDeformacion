@@ -101,7 +101,7 @@ window.CURSOS = {
   },
   "python": {
     "titulo": "Programación con Python + Automatización con IA",
-    "areaNombre": "Empresariales",
+    "areaNombre": "Tecnológicos",
     "descripcion": "Aprende a programar con Python y a automatizar procesos con inteligencia artificial, desarrollando proyectos prácticos que podrás aplicar en tu negocio o empleo.",
     "modalidad": "Virtual (clases en vivo)",
     "sedes": "Todo el Ecuador",
@@ -152,7 +152,7 @@ window.CURSOS = {
   },
   "impresion-3d": {
     "titulo": "Impresión 3D y Diseño de Piezas",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Curso profesional para convertir tus ideas en objetos reales: aprende a modelar piezas, configurar la impresora y resolver las fallas más comunes de impresión.",
     "modalidad": "Presencial o virtual",
     "sedes": "Guayaquil y Quito · Virtual para todo el Ecuador",
@@ -174,7 +174,7 @@ window.CURSOS = {
   },
   "servicio-tecnico": {
     "titulo": "Servicio Técnico Integral",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Repara hoy, crea tu futuro: aprende a diagnosticar y reparar equipos electrónicos en un curso 100% práctico, con herramientas y equipos incluidos.",
     "modalidad": "Presencial",
     "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
@@ -197,7 +197,7 @@ window.CURSOS = {
   },
   "aires-acondicionados": {
     "titulo": "Aires Acondicionados e Introducción a Neveras",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Domina la climatización profesional: aprende a instalar, mantener y diagnosticar equipos de aire acondicionado, detectar fugas y conoce los fundamentos de la reparación de neveras.",
     "modalidad": "Presencial",
     "sedes": "Guayaquil y Quito",
@@ -220,7 +220,7 @@ window.CURSOS = {
   },
   "ebanisteria": {
     "titulo": "Ebanistería y Carpintería con Melamina",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Convierte tu pasión en un oficio real: diseña y fabrica tus propios muebles en melamina, practicando con herramientas profesionales y logrando acabados con calidad de taller.",
     "sedes": "Guayaquil y Quito (Edificio TorreNova Piso 5 Of.5B)",
     "temasTitulo": "Aprenderás",
@@ -239,7 +239,7 @@ window.CURSOS = {
   },
   "diseno-modas": {
     "titulo": "Diseño de Modas: Corte y Confección",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Transforma tu pasión en tu profesión: aprende corte y confección desde cero, guiado por docentes expertos, hasta crear tu propia colección.",
     "sedes": "Guayaquil y Quito",
     "temasTitulo": "Aprenderás",
@@ -257,7 +257,7 @@ window.CURSOS = {
   },
   "mecanica-motos": {
     "titulo": "Mecánica de Motos",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Aprende desde cero y conviértete en un mecánico profesional: diagnostica, repara y da mantenimiento a motocicletas en un curso 100% práctico.",
     "modalidad": "Presencial",
     "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
@@ -280,7 +280,7 @@ window.CURSOS = {
   },
   "electricidad": {
     "titulo": "Electricidad Residencial y Domótica",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Curso profesional práctico, actual y con salida laboral: aprende electricidad residencial y domótica para convertir cualquier vivienda en una casa inteligente.",
     "modalidad": "Presencial",
     "sedes": "Guayaquil y Quito",
@@ -302,7 +302,7 @@ window.CURSOS = {
   },
   "electrodomesticos": {
     "titulo": "Reparación de Electrodomésticos",
-    "areaNombre": "Tecnológicos",
+    "areaNombre": "Técnicos",
     "descripcion": "Aprende desde cero y desarrolla una habilidad con alta demanda: diagnostica y repara los electrodomésticos más comunes del hogar con clases prácticas y casos reales.",
     "modalidad": "Presencial",
     "sedes": "Guayaquil (Sauces 8) y Quito (Edificio TorreNova Piso 5 Of.5B)",
